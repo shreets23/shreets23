@@ -60,7 +60,7 @@ More projects coming soon!
 
 ### 🤝 Connect with Me
 
-- LinkedIn: [https://www.linkedin.com/in/harini-shree-t-s-67b24a427?utm_source=share_via&utm_content=profile&utm_medium=member_android]
+- LinkedIn: https://www.linkedin.com/in/harini-shree-t-s-67b24a427?utm_source=share_via&utm_content=profile&utm_medium=member_android
 - GitHub: [@shreets23](https://github.com/shreets23)
 
 ---
